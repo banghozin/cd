@@ -3695,3 +3695,5 @@
 {"ts":"2026-12-20T00:26:18.982Z","market":"stock","symbol":"NVDA","bias":"sell","score":-0.4,"price":141.22000122070312}
 {"ts":"2026-12-20T05:53:25.193Z","market":"stock","symbol":"AAPL","bias":"sell","score":-0.8,"price":337.760009765625}
 {"ts":"2026-12-20T05:53:25.275Z","market":"stock","symbol":"NVDA","bias":"sell","score":-0.4,"price":141.22000122070312}
+{"ts":"2026-12-20T11:36:24.496Z","market":"stock","symbol":"AAPL","bias":"sell","score":-0.8,"price":337.760009765625}
+{"ts":"2026-12-20T11:36:24.574Z","market":"stock","symbol":"NVDA","bias":"sell","score":-0.4,"price":141.22000122070312}
